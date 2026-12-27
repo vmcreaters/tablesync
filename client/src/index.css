@@ -1,0 +1,354 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =====================================================================
+   TableSync Multi-Theme Token System (RGB channels for Tailwind alpha)
+   ===================================================================== */
+
+/* 1. Warm Bistro (Default) */
+:root,
+[data-theme='bistro'] {
+  --c-bg: 247 245 240;
+  --c-surface: 255 255 255;
+  --c-surface-alt: 252 251 249;
+  --c-border: 239 235 226;
+  --c-border-strong: 226 220 208;
+  --c-ink-900: 22 22 26;
+  --c-ink-800: 36 36 43;
+  --c-ink-700: 60 60 72;
+  --c-ink-600: 85 85 98;
+  --c-ink-500: 112 112 124;
+  --c-ink-400: 138 138 150;
+  --c-brand-50: 255 244 237;
+  --c-brand-100: 255 228 209;
+  --c-brand-400: 242 122 76;
+  --c-brand-500: 232 93 42;
+  --c-brand-600: 209 74 26;
+  --c-brand-700: 173 59 20;
+  --c-kds-bg: 14 16 21;
+  --c-kds-surface: 22 26 34;
+  --c-kds-elevated: 30 35 46;
+  --c-kds-border: 43 50 66;
+}
+
+/* 2. Olive & Linen (Mediterranean / Farm-to-Table) */
+[data-theme='olive'] {
+  --c-bg: 242 245 238;
+  --c-surface: 251 252 249;
+  --c-surface-alt: 247 249 244;
+  --c-border: 223 230 215;
+  --c-border-strong: 202 213 190;
+  --c-ink-900: 24 34 26;
+  --c-ink-800: 39 54 42;
+  --c-ink-700: 58 77 62;
+  --c-ink-600: 78 97 82;
+  --c-ink-500: 102 120 105;
+  --c-ink-400: 127 143 130;
+  --c-brand-50: 239 246 236;
+  --c-brand-100: 218 234 212;
+  --c-brand-400: 104 149 93;
+  --c-brand-500: 78 122 69;
+  --c-brand-600: 62 100 54;
+  --c-brand-700: 47 79 41;
+  --c-kds-bg: 14 20 15;
+  --c-kds-surface: 21 30 23;
+  --c-kds-elevated: 29 41 32;
+  --c-kds-border: 44 62 47;
+}
+
+/* 3. Coastal Slate (Waterfront Seafood & Terrace) */
+[data-theme='coastal'] {
+  --c-bg: 241 245 249;
+  --c-surface: 255 255 255;
+  --c-surface-alt: 248 250 252;
+  --c-border: 226 232 240;
+  --c-border-strong: 203 213 225;
+  --c-ink-900: 15 23 42;
+  --c-ink-800: 30 41 59;
+  --c-ink-700: 51 65 85;
+  --c-ink-600: 71 85 105;
+  --c-ink-500: 100 116 139;
+  --c-ink-400: 148 163 184;
+  --c-brand-50: 240 249 255;
+  --c-brand-100: 224 242 254;
+  --c-brand-400: 56 189 248;
+  --c-brand-500: 2 132 199;
+  --c-brand-600: 3 105 161;
+  --c-brand-700: 7 89 133;
+  --c-kds-bg: 11 18 32;
+  --c-kds-surface: 17 28 48;
+  --c-kds-elevated: 25 39 64;
+  --c-kds-border: 39 58 92;
+}
+
+/* 4. Midnight Gold (Luxury Fine Dining — Dark) */
+[data-theme='midnight'] {
+  color-scheme: dark;
+  --c-bg: 13 15 20;
+  --c-surface: 21 25 34;
+  --c-surface-alt: 26 31 42;
+  --c-border: 39 46 62;
+  --c-border-strong: 56 66 88;
+  --c-ink-900: 244 241 234;
+  --c-ink-800: 226 221 210;
+  --c-ink-700: 204 198 186;
+  --c-ink-600: 172 169 162;
+  --c-ink-500: 142 146 160;
+  --c-ink-400: 116 122 140;
+  --c-brand-50: 46 37 22;
+  --c-brand-100: 66 52 28;
+  --c-brand-400: 230 192 115;
+  --c-brand-500: 212 168 83;
+  --c-brand-600: 190 146 62;
+  --c-brand-700: 158 119 46;
+  --c-kds-bg: 9 11 16;
+  --c-kds-surface: 18 22 30;
+  --c-kds-elevated: 27 33 45;
+  --c-kds-border: 45 53 72;
+}
+
+/* 5. Velvet Espresso (Steakhouse & Wine Bar — Dark) */
+[data-theme='espresso'] {
+  color-scheme: dark;
+  --c-bg: 20 15 16;
+  --c-surface: 31 23 24;
+  --c-surface-alt: 39 29 31;
+  --c-border: 58 43 46;
+  --c-border-strong: 79 58 62;
+  --c-ink-900: 247 237 233;
+  --c-ink-800: 232 217 212;
+  --c-ink-700: 210 193 188;
+  --c-ink-600: 182 163 158;
+  --c-ink-500: 152 132 128;
+  --c-ink-400: 126 106 102;
+  --c-brand-50: 54 22 29;
+  --c-brand-100: 78 30 40;
+  --c-brand-400: 224 99 120;
+  --c-brand-500: 194 65 86;
+  --c-brand-600: 168 50 70;
+  --c-brand-700: 138 38 55;
+  --c-kds-bg: 15 11 12;
+  --c-kds-surface: 28 20 22;
+  --c-kds-elevated: 38 28 30;
+  --c-kds-border: 62 46 49;
+}
+
+/* 6. Rugged Iron (Industrial Smokehouse & Wood-Fire Grill — Dark) */
+[data-theme='rugged'] {
+  color-scheme: dark;
+  --c-bg: 23 22 20;
+  --c-surface: 34 32 28;
+  --c-surface-alt: 43 40 35;
+  --c-border: 64 60 52;
+  --c-border-strong: 89 83 72;
+  --c-ink-900: 239 236 230;
+  --c-ink-800: 222 217 207;
+  --c-ink-700: 199 193 182;
+  --c-ink-600: 171 164 152;
+  --c-ink-500: 143 137 126;
+  --c-ink-400: 118 113 104;
+  --c-brand-50: 54 34 18;
+  --c-brand-100: 78 48 22;
+  --c-brand-400: 232 146 66;
+  --c-brand-500: 217 119 36;
+  --c-brand-600: 191 98 22;
+  --c-brand-700: 158 78 15;
+  --c-kds-bg: 17 16 14;
+  --c-kds-surface: 28 26 23;
+  --c-kds-elevated: 38 35 30;
+  --c-kds-border: 64 60 52;
+}
+
+/* Automatic surface adaptation for dark themes on standard bg-white cards */
+[data-theme='midnight'] .bg-white,
+[data-theme='espresso'] .bg-white,
+[data-theme='rugged'] .bg-white {
+  background-color: rgb(var(--c-surface));
+}
+[data-theme='midnight'] .bg-white\/95,
+[data-theme='espresso'] .bg-white\/95,
+[data-theme='rugged'] .bg-white\/95,
+[data-theme='midnight'] .bg-white\/70,
+[data-theme='espresso'] .bg-white\/70,
+[data-theme='rugged'] .bg-white\/70 {
+  background-color: rgb(var(--c-surface) / 0.92);
+}
+[data-theme='midnight'] input,
+[data-theme='midnight'] select,
+[data-theme='midnight'] textarea,
+[data-theme='espresso'] input,
+[data-theme='espresso'] select,
+[data-theme='espresso'] textarea,
+[data-theme='rugged'] input,
+[data-theme='rugged'] select,
+[data-theme='rugged'] textarea {
+  background-color: rgb(var(--c-surface-alt));
+  color: rgb(var(--c-ink-900));
+  border-color: rgb(var(--c-border-strong));
+}
+[data-theme='midnight'] .recharts-default-tooltip,
+[data-theme='espresso'] .recharts-default-tooltip,
+[data-theme='rugged'] .recharts-default-tooltip {
+  background-color: rgb(var(--c-surface-alt)) !important;
+  border-color: rgb(var(--c-border-strong)) !important;
+  color: rgb(var(--c-ink-900)) !important;
+}
+/* Ensure dark-theme floor-plan cards stay vivid and high-contrast */
+[data-theme='midnight'] .text-emerald-950,
+[data-theme='espresso'] .text-emerald-950,
+[data-theme='rugged'] .text-emerald-950 { color: #d1fae5; }
+[data-theme='midnight'] .bg-emerald-50\/70,
+[data-theme='espresso'] .bg-emerald-50\/70,
+[data-theme='rugged'] .bg-emerald-50\/70 { background-color: rgba(16, 185, 129, 0.14); border-color: rgba(16, 185, 129, 0.48); }
+[data-theme='midnight'] .text-rose-950,
+[data-theme='espresso'] .text-rose-950,
+[data-theme='rugged'] .text-rose-950 { color: #ffe4e6; }
+[data-theme='midnight'] .bg-rose-50\/75,
+[data-theme='espresso'] .bg-rose-50\/75,
+[data-theme='rugged'] .bg-rose-50\/75 { background-color: rgba(244, 63, 94, 0.14); border-color: rgba(244, 63, 94, 0.48); }
+[data-theme='midnight'] .text-amber-950,
+[data-theme='espresso'] .text-amber-950,
+[data-theme='rugged'] .text-amber-950 { color: #fef3c7; }
+[data-theme='midnight'] .bg-amber-50\/80,
+[data-theme='espresso'] .bg-amber-50\/80,
+[data-theme='rugged'] .bg-amber-50\/80 { background-color: rgba(245, 158, 11, 0.14); border-color: rgba(245, 158, 11, 0.48); }
+[data-theme='midnight'] .text-blue-950,
+[data-theme='espresso'] .text-blue-950,
+[data-theme='rugged'] .text-blue-950 { color: #dbeafe; }
+[data-theme='midnight'] .bg-blue-50\/80,
+[data-theme='espresso'] .bg-blue-50\/80,
+[data-theme='rugged'] .bg-blue-50\/80 { background-color: rgba(59, 130, 246, 0.15); border-color: rgba(59, 130, 246, 0.5); }
+[data-theme='midnight'] .text-orange-950,
+[data-theme='espresso'] .text-orange-950,
+[data-theme='rugged'] .text-orange-950 { color: #ffedd5; }
+[data-theme='midnight'] .bg-orange-50,
+[data-theme='espresso'] .bg-orange-50,
+[data-theme='rugged'] .bg-orange-50 { background-color: rgba(249, 115, 22, 0.18); border-color: rgba(249, 115, 22, 0.65); }
+
+/* Keep inverted primary buttons readable on dark themes */
+[data-theme='midnight'] .bg-ink-900.text-white,
+[data-theme='espresso'] .bg-ink-900.text-white,
+[data-theme='rugged'] .bg-ink-900.text-white {
+  background-color: rgb(var(--c-brand-500));
+  color: #ffffff;
+}
+[data-theme='midnight'] .bg-ink-900.text-white,
+[data-theme='rugged'] .bg-ink-900.text-white {
+  color: #14120c;
+}
+[data-theme='midnight'] .hover\:bg-ink-900:hover,
+[data-theme='espresso'] .hover\:bg-ink-900:hover,
+[data-theme='rugged'] .hover\:bg-ink-900:hover {
+  background-color: rgb(var(--c-brand-600));
+}
+/* Soften bright status pills and boost unoccupied seat dots in dark themes */
+[data-theme='midnight'] .bg-emerald-50.border-emerald-200,
+[data-theme='espresso'] .bg-emerald-50.border-emerald-200,
+[data-theme='rugged'] .bg-emerald-50.border-emerald-200 {
+  background-color: rgba(16, 185, 129, 0.14);
+  border-color: rgba(16, 185, 129, 0.35);
+  color: #6ee7b7;
+}
+[data-theme='midnight'] .bg-black\/10,
+[data-theme='espresso'] .bg-black\/10,
+[data-theme='rugged'] .bg-black\/10 {
+  background-color: rgba(255, 255, 255, 0.18);
+}
+[data-theme='midnight'] .border-black\/10,
+[data-theme='espresso'] .border-black\/10,
+[data-theme='rugged'] .border-black\/10 {
+  border-color: rgba(255, 255, 255, 0.14);
+}
+/* Subtle rugged industrial grain texture & crisp iron borders */
+[data-theme='rugged'] body {
+  background-image:
+    radial-gradient(rgba(255, 248, 230, 0.025) 1px, transparent 0),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.015), rgba(0, 0, 0, 0.18));
+  background-size: 20px 20px, 100% 100%;
+}
+[data-theme='rugged'] .shadow-card {
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.45), 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    height: 100%;
+  }
+
+  body {
+    background-color: rgb(var(--c-bg));
+    color: rgb(var(--c-ink-900));
+    transition: background-color 260ms ease, color 260ms ease;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  }
+
+  button, a {
+    transition-property: color, background-color, border-color, box-shadow, transform, opacity;
+    transition-duration: 180ms;
+    transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  button:not(:disabled):active {
+    transform: scale(0.97);
+  }
+}
+
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+  }
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background: rgba(138, 138, 150, 0.3);
+    border-radius: 9999px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb:hover {
+    background: rgba(138, 138, 150, 0.5);
+  }
+
+  /* Stagger helpers for smooth cascading entrances */
+  .stagger-1 { animation-delay: 40ms; }
+  .stagger-2 { animation-delay: 85ms; }
+  .stagger-3 { animation-delay: 130ms; }
+  .stagger-4 { animation-delay: 175ms; }
+  .stagger-5 { animation-delay: 220ms; }
+  .stagger-6 { animation-delay: 265ms; }
+  .stagger-7 { animation-delay: 310ms; }
+  .stagger-8 { animation-delay: 355ms; }
+
+  .hover-lift {
+    transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 220ms ease, border-color 220ms ease;
+  }
+  .hover-lift:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 26px rgba(22, 22, 26, 0.12);
+  }
+
+  .skeleton-shimmer {
+    background: linear-gradient(90deg, rgb(var(--c-border)) 25%, rgb(var(--c-bg)) 50%, rgb(var(--c-border)) 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.8s linear infinite;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
